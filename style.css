@@ -1,0 +1,63 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0a0f24;
+    color: white;
+    text-align: center;
+}
+
+.tela-inicio, .tela-quiz {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container-inicio {
+    max-width: 400px;
+}
+
+.btn {
+    display: inline-block;
+    background: #00e4ff;
+    padding: 12px 22px;
+    color: #00141a;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-top: 18px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.quiz-header {
+    position: absolute;
+    top: 10px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    font-size: 18px;
+}
+
+.quiz-container {
+    width: 80%;
+    max-width: 700px;
+}
+
+.opcoes-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.opcao {
+    padding: 12px;
+    border-radius: 6px;
+    background: #1a2747;
+    cursor: pointer;
+}
+
+.correta { background: #00ff9d !important; color: #001c0a; }
+.errada { background: #ff3b58 !important; color: #1a0006; }
+
+.oculto { display: none; }

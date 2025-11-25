@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="tela-quiz">
+
+    <header class="quiz-header">
+        <div>Nível: <span id="nivelAtual">Básico</span></div>
+        <div>Pergunta: <span id="contadorPergunta">1</span>/10</div>
+        <div>Pontuação: <span id="pontuacao">0</span></div>
+    </header>
+
+    <main class="quiz-container">
+        <h2 id="perguntaTexto"></h2>
+        <div id="opcoes" class="opcoes-container"></div>
+    </main>
+
+    <footer>
+        <button id="btnProximo" class="btn oculto">Próxima</button>
+    </footer>
+
+    <script src="quiz.js"></script>
+</body>
+</html>
